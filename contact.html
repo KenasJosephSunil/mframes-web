@@ -93,13 +93,13 @@
   <div class="wrap">
     <div class="contact-grid">
       <form id="cform" class="form" data-reveal>
-        <div class="field"><label>Name</label><input name="name" type="text" required placeholder="Your name" /></div>
-        <div class="field"><label>Company</label><input name="company" type="text" placeholder="Company (optional)" /></div>
-        <div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@email.com" /></div>
-        <div class="field"><label>What do you need?</label>
-          <select name="service"><option>Photography</option><option>Videography</option><option>Video Editing &amp; Colour</option><option>Creative Direction &amp; Production</option><option>Event / Sports Coverage</option><option>Not sure yet</option></select>
+        <div class="field"><label for="project-name">Name</label><input autocomplete="name" id="project-name" name="name" type="text" required placeholder="Your name" /></div>
+        <div class="field"><label for="project-company">Company</label><input autocomplete="organization" id="project-company" name="company" type="text" placeholder="Company (optional)" /></div>
+        <div class="field"><label for="project-email">Email</label><input autocomplete="email" id="project-email" name="email" type="email" required placeholder="you@email.com" /></div>
+        <div class="field"><label for="project-service">What do you need?</label>
+          <select id="project-service" name="service"><option>Photography</option><option>Videography</option><option>Video Editing &amp; Colour</option><option>Creative Direction &amp; Production</option><option>Event / Sports Coverage</option><option>Not sure yet</option></select>
         </div>
-        <div class="field full"><label>Tell us about it</label><textarea name="message" placeholder="A few lines about your project, goals and timeline."></textarea></div>
+        <div class="field full"><label for="project-message">Tell us about it</label><textarea id="project-message" name="message" placeholder="A few lines about your project, goals and timeline."></textarea></div>
         <div class="field full"><button type="submit" class="btn">Open email draft ↗︎</button></div>
       <p class="note">This opens your email app with a draft. Send the email there to complete your enquiry, or contact us on WhatsApp.</p>
       </form>
