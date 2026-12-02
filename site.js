@@ -136,7 +136,15 @@ if (form){
 (function(){
   const btn = document.getElementById('soundBtn');
   const v = document.querySelector('.hero-video');
-  if(!btn || !v) return;
+  if (!btn || !v) return;
+  const canAutoplay = matchMedia('(min-width: 861px) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches;
+  if (!canAutoplay || navigator.connection?.saveData) return;
+  v.play().then(() => {
+    v.controls = false;
+    btn.hidden = false;
+  }).catch(() => {
+    // Keep the native play control when the browser blocks autoplay.
+  });
   btn.addEventListener('click', () => {
     v.muted = !v.muted;
     btn.classList.toggle('is-muted', v.muted);
